@@ -10,15 +10,12 @@
     ./hardware-configuration.nix
     inputs.home-manager.nixosModules.default
 
-    ../../modules/nixos/utils/bottom.nix
-
     ../../modules/nixos/utils/keyd
-    # ../../modules/nixos/hosting/jellyfin.nix
+    ../../modules/nixos/hosting/jellyfin.nix
     # ../../modules/nixos/hosting/adguard.nix
 
-    ../../servers/glance/docker-compose.nix
     # ../../servers/actual-budget/docker-compose.nix
-    ../../servers/paperless/docker-compose.nix
+    # ../../servers/paperless/docker-compose.nix
     # ../../servers/viewtube/docker-compose.nix
   ];
 
@@ -93,7 +90,6 @@
   # Activate Nix Flakes and nix-command
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
-
   # Enable the OpenSSH daemon.
   services.openssh.enable = true;
 
@@ -106,13 +102,9 @@
   networking.firewall.allowedTCPPorts = [
     # SSH
     22
-    # Website Landing Page
-    8080
-    80
-    # Keine Ahnung
-    5006
-    # Viewtube
-    8066
+    # Glance
+    # 80
+    # 8080
   ];
   networking.firewall.allowedUDPPorts = [
     # Tailscale
@@ -129,5 +121,4 @@
   # Before changing this value read the documentation for this option
   # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
   system.stateVersion = "24.05"; # Did you read the comment?
-
 }

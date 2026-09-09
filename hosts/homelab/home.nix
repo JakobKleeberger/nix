@@ -1,4 +1,4 @@
-{ pkgs , ...}: {
+{ pkgs , inputs ,  ...}: {
   imports = [
     ../../modules/home-manager/terminal
   ];
@@ -13,6 +13,7 @@
     # Power Manager
     powertop
     compose2nix
+    inputs.nvim.packages.x86_64-linux.default
   ];
 
   home.file = { };
@@ -20,6 +21,7 @@
   home.sessionVariables = {
     EDITOR = "nvim";
   };
+
 
   # programs.bash.enable = true;
 
