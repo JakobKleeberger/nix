@@ -12,11 +12,7 @@
 
     ../../modules/nixos/utils/keyd
     ../../modules/nixos/hosting/jellyfin.nix
-    # ../../modules/nixos/hosting/adguard.nix
-
-    # ../../servers/actual-budget/docker-compose.nix
-    # ../../servers/paperless/docker-compose.nix
-    # ../../servers/viewtube/docker-compose.nix
+    ../../modules/nixos/hosting/immich.nix
   ];
 
   # Bootloader.
@@ -33,6 +29,8 @@
 
   # Enable networking
   networking.networkmanager.enable = true;
+
+  virtualisation.docker.enable = true;
 
   # Set your time zone.
   time.timeZone = "Europe/Berlin";
@@ -120,5 +118,5 @@
   # this value at the release version of the first install of this system.
   # Before changing this value read the documentation for this option
   # (e.g. man configuration.nix or on https://nixos.org/nixos/options.html).
-  system.stateVersion = "24.05"; # Did you read the comment?
+  system.stateVersion = "26.05"; # Did you read the comment?
 }
