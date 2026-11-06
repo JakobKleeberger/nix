@@ -11,7 +11,7 @@
     openFirewall = true;
     group = "users";
     user = "homelab";
-    dataDir = "/home/homelab/radarr";
+    dataDir = "/var/lib/radarr";
   };
 
   services.sonarr = {
@@ -19,17 +19,21 @@
     openFirewall = true;
     group = "users";
     user = "homelab";
-    dataDir = "/home/homelab/sonarr";
+    dataDir = "/var/lib/sonarr";
   };
 
   services.sabnzbd = {
     enable = true;
     openFirewall = true;
+    allowConfigWrite = true;
+    settings.misc.host = "0.0.0.0";
+    settings.misc.inet_exposure = 4;
+    settings.misc.port = 8088;
     group = "users";
     user = "homelab";
   };
 
-  services.jellyseerr = {
+  services.seerr = {
     enable = true;
     openFirewall = true;
   };

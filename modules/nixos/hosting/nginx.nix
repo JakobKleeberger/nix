@@ -1,7 +1,7 @@
 { ... }: {
   services.nginx = {
     enable = true;
-    virtualHosts."kleeberger.de" = {
+    virtualHosts."klee-berger.de" = {
       addSSL = true;
       enableACME = true;
       locations."/" = {
