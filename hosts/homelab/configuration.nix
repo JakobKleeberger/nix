@@ -12,7 +12,6 @@
 
     ../../modules/nixos/utils/keyd
     ../../modules/nixos/hosting/jellyfin.nix
-    ../../modules/nixos/hosting/immich.nix
   ];
 
   # Bootloader.

@@ -6,7 +6,7 @@
     openFirewall = true;
     environment.IMMICH_LOG_LEVEL = "warn";
     mediaLocation = "/var/lib/immich";
-    accerlationDevices = null;
+    accelerationDevices = null;
   };
 
   users.users.immich.extraGroups = [ "video" "render" ];
